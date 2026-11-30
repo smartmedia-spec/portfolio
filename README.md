@@ -41,6 +41,7 @@ The following repositories hold the technical documentation for selected robotic
 - [Traffic Light System](https://github.com/smartmedia-spec/Traffic-Light-System)
 - [Smart Hand Washer](https://github.com/smartmedia-spec/Smart-Hand-Washer)
 - [Obstacle Avoiding Car](https://github.com/smartmedia-spec/ObstacleAvoidingCar)
+- [SmartVoice – Sensor-Based Voice Communication System](https://github.com/smartmedia-spec/Sensor-Based-Voice-Communication-System)
 
 Each project README records its purpose, components, learning outcomes, and the evidence still required. Wiring, final code, photographs and test results will be added only after they are confirmed from the actual builds.
 
