@@ -69,6 +69,10 @@ Multidisciplinary communications and digital media professional with experience 
 
 Selected projects and learning initiatives documented in the professional portfolio and project repositories. These demonstrate project design, technical exploration and educational resource development; build and testing status varies by project.
 
+- **Smart Pumping System:** Arduino-based tank-level monitoring and pump-control project. An HC-SR04 ultrasonic sensor measures the distance to the water surface, while an Arduino Uno uses a relay module to control a low-voltage DC pump according to configurable low- and high-level thresholds. [Project documentation](https://github.com/smartmedia-spec/Smart-pumping-system)
+- **SmartVoice — Sensor-Based Voice Communication System:** An intelligent sensing and voice-feedback project concept combining soil-moisture, water/rain and ultrasonic sensing with spoken status and welcome messages. [Project repository](https://github.com/smartmedia-spec/Sensor-Based-Voice-Communication-System)
+- **Advert-home — Promotional Video Production:** Concept development and production/editing of a vertical promotional video for Smart Brains Kenya, documented in a dedicated repository. [Video project repository](https://github.com/smartmedia-spec/Advert-home)
+
 - **Smart Hand Washer:** Documented Arduino-based touch-free hand-washing concept using an HC-SR04 ultrasonic sensor to detect a hand and control a DC water pump through an appropriate driver circuit.
 - **Smart Dustbin:** Arduino Uno learning project combining ultrasonic distance sensing and servo control to demonstrate an automatically operated bin lid.
 - **Traffic Light System:** Beginner physical-computing project introducing LED circuits, digital outputs, sequencing and basic control logic.
@@ -82,6 +86,10 @@ Project documentation:
 - [Smart Hand Washer](https://github.com/smartmedia-spec/Smart-Hand-Washer)
 - [Smart Dustbin](https://github.com/smartmedia-spec/Smart-Dustbin)
 - [Traffic Light System](https://github.com/smartmedia-spec/Traffic-Light-System)
+- [Obstacle Avoiding Car](https://github.com/smartmedia-spec/ObstacleAvoidingCar)
+- [Smart Pumping System](https://github.com/smartmedia-spec/Smart-pumping-system)
+- [SmartVoice — Sensor-Based Voice Communication System](https://github.com/smartmedia-spec/Sensor-Based-Voice-Communication-System)
+- [Advert-home — Promotional Video](https://github.com/smartmedia-spec/Advert-home)
 
 ## Technical Skills & Tools
 
